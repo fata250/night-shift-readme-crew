@@ -1,5 +1,5 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync, appendFileSync } from 'fs';
-import { join } from 'path';
+import { join, resolve, sep } from 'path';
 import { runAgent, ChatCompletionsCompatibleProvider } from '@future-agi/omega-core';
 
 async function askAgent(name, instructions, prompt) {
@@ -14,6 +14,20 @@ async function askAgent(name, instructions, prompt) {
 
 const DEFAULT_TARGET = './sample-service';
 const RUNS_DIR = 'runs';
+
+function safeRunId(runId) {
+  if (!/^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$/.test(runId)) throw new Error('invalid runId');
+  return runId;
+}
+function safeTarget(target) {
+  const root = resolve('.');
+  const abs = resolve(root, target);
+  if (abs !== root && !abs.startsWith(root + sep)) throw new Error('target outside workspace');
+  return abs;
+}
+function runFile(runId, suffix) {
+  return join(RUNS_DIR, safeRunId(runId) + suffix);
+}
 
 export function extractNpmRunScripts(readmeText) {
   const regex = /npm run\s+([\w:-]+)/gi;
@@ -37,17 +51,17 @@ function logStep(runId, step, event) {
     event
   };
   const logLine = JSON.stringify(entry) + '\n';
-  appendFileSync(join(RUNS_DIR, `${runId}.jsonl`), logLine);
-  console.log(JSON.stringify(entry));
+  appendFileSync(runFile(runId, '.jsonl'), logLine);
+  console.log(JSON.stringify({ ts: entry.ts, runId: entry.runId, step: entry.step }));
 }
 
 function saveCheckpoint(runId, data) {
   if (!existsSync(RUNS_DIR)) mkdirSync(RUNS_DIR);
-  writeFileSync(join(RUNS_DIR, `${runId}.checkpoint.json`), JSON.stringify(data, null, 2));
+  writeFileSync(runFile(runId, '.checkpoint.json'), JSON.stringify(data, null, 2));
 }
 
 function loadCheckpoint(runId) {
-  const path = join(RUNS_DIR, `${runId}.checkpoint.json`);
+  const path = runFile(runId, '.checkpoint.json');
   if (!existsSync(path)) return null;
   const content = readFileSync(path, 'utf-8');
   return JSON.parse(content);
@@ -144,10 +158,11 @@ function generateReport(runId, target, missing, inspectorData, reviewData) {
     markdown += `No missing scripts detected. Verify all scripts are properly configured.\n`;
   }
 
-  writeFileSync(join(RUNS_DIR, `${runId}.md`), markdown);
+  writeFileSync(runFile(runId, '.md'), markdown);
 }
 
 async function startRun(runId, target) {
+  target = safeTarget(target);
   const readmePath = join(target, 'README.md');
   const pkgPath = join(target, 'package.json');
 
@@ -190,6 +205,7 @@ async function startRun(runId, target) {
 }
 
 async function resumeRun(runId, target) {
+  target = safeTarget(target);
   const checkpoint = loadCheckpoint(runId);
 
   if (!checkpoint) {
