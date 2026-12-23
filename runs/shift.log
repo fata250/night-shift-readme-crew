@@ -1,0 +1,139 @@
+2026-12-23T09:29:41+00:00 shift started target=./sample-service
+2026-12-23T09:29:41+00:00 pass start pass-20261223-092941
+{"ts":"2026-12-23T09:29:47.745Z","runId":"pass-20261223-092941","step":"start","event":{"runId":"pass-20261223-092941","target":"./sample-service","missing":["demo"],"readmeScripts":["demo"],"packageScripts":{"demo:local":"echo demo"},"steps":{"evidence":{"done":false,"ts":null}},"inspector":null,"reviewer":null}}
+{"ts":"2026-12-23T09:30:23.615Z","runId":"pass-20261223-092941","step":"inspect","event":{"runId":"pass-20261223-092941","target":"./sample-service","missing":["demo"],"readmeScripts":["demo"],"packageScripts":{"demo:local":"echo demo"},"steps":{"evidence":{"done":true,"ts":"2026-12-23T09:30:23.615Z"}},"inspector":"I don't have access to examine your README and package.json files, so I can't analyze the specific mismatch between the scripts listed. Could you please share the contents of your README or the relevant script sections from package.json? Once I can see the actual scripts, I'll explain the difference in at most 3 sentences as requested.","reviewer":null}}
+{"ts":"2026-12-23T09:31:11.836Z","runId":"pass-20261223-092941","step":"review","event":{"runId":"pass-20261223-092941","target":"./sample-service","missing":["demo"],"readmeScripts":["demo"],"packageScripts":{"demo:local":"echo demo"},"steps":{"evidence":{"done":true,"ts":"2026-12-23T09:30:23.615Z"}},"inspector":"I don't have access to examine your README and package.json files, so I can't analyze the specific mismatch between the scripts listed. Could you please share the contents of your README or the relevant script sections from package.json? Once I can see the actual scripts, I'll explain the difference in at most 3 sentences as requested.","reviewer":"The script \"demo\" is missing from the package.json configuration file. While the README specifies \"demo\" as the command to run, the package.json only contains \"demo:local\", meaning the \"demo\" script is not defined and therefore unavailable for execution."}}
+2026-12-23T09:31:12+00:00 pass end pass-20261223-092941 ok
+2026-12-23T10:03:34+00:00 shift started target=./sample-service
+2026-12-23T10:03:34+00:00 pass start pass-20261223-100334
+{"ts":"2026-12-23T10:03:41.236Z","runId":"pass-20261223-100334","step":"start"}
+{"ts":"2026-12-23T10:03:43.417Z","runId":"pass-20261223-100334","step":"inspect"}
+{"ts":"2026-12-23T10:03:45.664Z","runId":"pass-20261223-100334","step":"review"}
+2026-12-23T10:03:45+00:00 pass end pass-20261223-100334 ok
+2026-12-23T10:24:57+00:00 shift started target=./sample-service
+2026-12-23T10:24:57+00:00 pass start pass-20261223-102457
+{"ts":"2026-12-23T10:25:03.484Z","runId":"pass-20261223-102457","step":"start"}
+{"ts":"2026-12-23T10:25:06.460Z","runId":"pass-20261223-102457","step":"inspect"}
+{"ts":"2026-12-23T10:25:09.033Z","runId":"pass-20261223-102457","step":"review"}
+2026-12-23T10:25:09+00:00 pass end pass-20261223-102457 ok
+2026-12-23T10:40:01+00:00 pass start pass-20261223-104001
+{"ts":"2026-12-23T10:40:07.652Z","runId":"pass-20261223-104001","step":"start"}
+{"ts":"2026-12-23T10:40:10.048Z","runId":"pass-20261223-104001","step":"inspect"}
+{"ts":"2026-12-23T10:40:12.499Z","runId":"pass-20261223-104001","step":"review"}
+2026-12-23T10:40:12+00:00 pass end pass-20261223-104001 ok
+2026-12-23T10:55:09+00:00 pass start pass-20261223-105509
+{"ts":"2026-12-23T10:55:15.216Z","runId":"pass-20261223-105509","step":"start"}
+{"ts":"2026-12-23T10:55:18.475Z","runId":"pass-20261223-105509","step":"inspect"}
+{"ts":"2026-12-23T10:55:20.922Z","runId":"pass-20261223-105509","step":"review"}
+2026-12-23T10:55:20+00:00 pass end pass-20261223-105509 ok
+2026-12-23T10:56:05+00:00 shift started target=./sample-service
+2026-12-23T10:56:05+00:00 pass start pass-20261223-105605
+{"ts":"2026-12-23T10:56:10.525Z","runId":"pass-20261223-105605","step":"start"}
+{"ts":"2026-12-23T10:56:13.856Z","runId":"pass-20261223-105605","step":"inspect"}
+{"ts":"2026-12-23T10:56:16.322Z","runId":"pass-20261223-105605","step":"review"}
+2026-12-23T10:56:16+00:00 pass end pass-20261223-105605 ok
+2026-12-23T11:09:54+00:00 pass start pass-20261223-110954
+{"ts":"2026-12-23T11:10:00.435Z","runId":"pass-20261223-110954","step":"start"}
+{"ts":"2026-12-23T11:10:03.450Z","runId":"pass-20261223-110954","step":"inspect"}
+{"ts":"2026-12-23T11:10:05.992Z","runId":"pass-20261223-110954","step":"review"}
+2026-12-23T11:10:06+00:00 pass end pass-20261223-110954 ok
+2026-12-23T11:24:53+00:00 pass start pass-20261223-112453
+{"ts":"2026-12-23T11:24:59.135Z","runId":"pass-20261223-112453","step":"start"}
+{"ts":"2026-12-23T11:25:01.838Z","runId":"pass-20261223-112453","step":"inspect"}
+{"ts":"2026-12-23T11:25:03.977Z","runId":"pass-20261223-112453","step":"review"}
+2026-12-23T11:25:04+00:00 pass end pass-20261223-112453 ok
+2026-12-23T11:39:56+00:00 pass start pass-20261223-113956
+{"ts":"2026-12-23T11:40:02.111Z","runId":"pass-20261223-113956","step":"start"}
+{"ts":"2026-12-23T11:40:04.729Z","runId":"pass-20261223-113956","step":"inspect"}
+{"ts":"2026-12-23T11:40:07.501Z","runId":"pass-20261223-113956","step":"review"}
+2026-12-23T11:40:07+00:00 pass end pass-20261223-113956 ok
+2026-12-23T11:54:58+00:00 pass start pass-20261223-115458
+{"ts":"2026-12-23T11:55:04.662Z","runId":"pass-20261223-115458","step":"start"}
+{"ts":"2026-12-23T11:55:06.843Z","runId":"pass-20261223-115458","step":"inspect"}
+{"ts":"2026-12-23T11:55:10.042Z","runId":"pass-20261223-115458","step":"review"}
+2026-12-23T11:55:10+00:00 pass end pass-20261223-115458 ok
+2026-12-23T12:10:08+00:00 pass start pass-20261223-121008
+{"ts":"2026-12-23T12:10:14.230Z","runId":"pass-20261223-121008","step":"start"}
+{"ts":"2026-12-23T12:10:17.497Z","runId":"pass-20261223-121008","step":"inspect"}
+{"ts":"2026-12-23T12:10:20.384Z","runId":"pass-20261223-121008","step":"review"}
+2026-12-23T12:10:20+00:00 pass end pass-20261223-121008 ok
+2026-12-23T12:25:17+00:00 pass start pass-20261223-122517
+{"ts":"2026-12-23T12:25:23.972Z","runId":"pass-20261223-122517","step":"start"}
+{"ts":"2026-12-23T12:25:26.701Z","runId":"pass-20261223-122517","step":"inspect"}
+{"ts":"2026-12-23T12:25:29.681Z","runId":"pass-20261223-122517","step":"review"}
+2026-12-23T12:25:29+00:00 pass end pass-20261223-122517 ok
+2026-12-23T12:39:58+00:00 pass start pass-20261223-123958
+{"ts":"2026-12-23T12:40:04.034Z","runId":"pass-20261223-123958","step":"start"}
+{"ts":"2026-12-23T12:40:07.051Z","runId":"pass-20261223-123958","step":"inspect"}
+{"ts":"2026-12-23T12:40:09.489Z","runId":"pass-20261223-123958","step":"review"}
+2026-12-23T12:40:09+00:00 pass end pass-20261223-123958 ok
+2026-12-23T12:55:06+00:00 pass start pass-20261223-125506
+{"ts":"2026-12-23T12:55:11.962Z","runId":"pass-20261223-125506","step":"start"}
+{"ts":"2026-12-23T12:55:15.093Z","runId":"pass-20261223-125506","step":"inspect"}
+{"ts":"2026-12-23T12:55:17.508Z","runId":"pass-20261223-125506","step":"review"}
+2026-12-23T12:55:17+00:00 pass end pass-20261223-125506 ok
+2026-12-23T13:09:58+00:00 pass start pass-20261223-130958
+{"ts":"2026-12-23T13:10:04.572Z","runId":"pass-20261223-130958","step":"start"}
+{"ts":"2026-12-23T13:10:07.093Z","runId":"pass-20261223-130958","step":"inspect"}
+{"ts":"2026-12-23T13:10:09.162Z","runId":"pass-20261223-130958","step":"review"}
+2026-12-23T13:10:09+00:00 pass end pass-20261223-130958 ok
+2026-12-23T13:24:56+00:00 pass start pass-20261223-132456
+{"ts":"2026-12-23T13:25:02.758Z","runId":"pass-20261223-132456","step":"start"}
+{"ts":"2026-12-23T13:25:05.649Z","runId":"pass-20261223-132456","step":"inspect"}
+{"ts":"2026-12-23T13:25:08.594Z","runId":"pass-20261223-132456","step":"review"}
+2026-12-23T13:25:08+00:00 pass end pass-20261223-132456 status=0
+2026-12-23T13:39:54+00:00 pass start pass-20261223-133954
+{"ts":"2026-12-23T13:40:00.223Z","runId":"pass-20261223-133954","step":"start"}
+{"ts":"2026-12-23T13:40:03.484Z","runId":"pass-20261223-133954","step":"inspect"}
+{"ts":"2026-12-23T13:40:06.330Z","runId":"pass-20261223-133954","step":"review"}
+2026-12-23T13:40:06+00:00 pass end pass-20261223-133954 exit=0
+2026-12-23T13:54:54+00:00 pass start pass-20261223-135454
+{"ts":"2026-12-23T13:55:00.803Z","runId":"pass-20261223-135454","step":"start"}
+{"ts":"2026-12-23T13:55:03.392Z","runId":"pass-20261223-135454","step":"inspect"}
+{"ts":"2026-12-23T13:55:06.306Z","runId":"pass-20261223-135454","step":"review"}
+2026-12-23T13:55:06+00:00 pass end pass-20261223-135454 ok
+2026-12-23T14:09:53+00:00 pass start pass-20261223-140953
+{"ts":"2026-12-23T14:09:59.588Z","runId":"pass-20261223-140953","step":"start"}
+{"ts":"2026-12-23T14:10:02.589Z","runId":"pass-20261223-140953","step":"inspect"}
+{"ts":"2026-12-23T14:10:05.589Z","runId":"pass-20261223-140953","step":"review"}
+2026-12-23T14:10:05+00:00 pass end pass-20261223-140953 ok
+2026-12-23T14:24:54+00:00 pass start pass-20261223-142454
+{"ts":"2026-12-23T14:25:00.953Z","runId":"pass-20261223-142454","step":"start"}
+{"ts":"2026-12-23T14:25:03.400Z","runId":"pass-20261223-142454","step":"inspect"}
+{"ts":"2026-12-23T14:25:05.901Z","runId":"pass-20261223-142454","step":"review"}
+2026-12-23T14:25:05+00:00 pass end pass-20261223-142454 ok
+2026-12-23T14:39:53+00:00 pass start pass-20261223-143953
+{"ts":"2026-12-23T14:39:59.717Z","runId":"pass-20261223-143953","step":"start"}
+{"ts":"2026-12-23T14:40:02.545Z","runId":"pass-20261223-143953","step":"inspect"}
+{"ts":"2026-12-23T14:40:05.034Z","runId":"pass-20261223-143953","step":"review"}
+2026-12-23T14:40:05+00:00 pass end pass-20261223-143953 ok
+2026-12-23T14:54:55+00:00 pass start pass-20261223-145455
+{"ts":"2026-12-23T14:55:01.772Z","runId":"pass-20261223-145455","step":"start"}
+{"ts":"2026-12-23T14:55:03.742Z","runId":"pass-20261223-145455","step":"inspect"}
+{"ts":"2026-12-23T14:55:06.750Z","runId":"pass-20261223-145455","step":"review"}
+2026-12-23T14:55:06+00:00 pass end pass-20261223-145455 ok
+2026-12-23T15:09:57+00:00 pass start pass-20261223-150957
+{"ts":"2026-12-23T15:10:03.942Z","runId":"pass-20261223-150957","step":"start"}
+{"ts":"2026-12-23T15:10:07.024Z","runId":"pass-20261223-150957","step":"inspect"}
+{"ts":"2026-12-23T15:10:09.626Z","runId":"pass-20261223-150957","step":"review"}
+2026-12-23T15:10:09+00:00 pass end pass-20261223-150957 ok
+2026-12-23T15:24:57+00:00 pass start pass-20261223-152457
+{"ts":"2026-12-23T15:25:03.772Z","runId":"pass-20261223-152457","step":"start"}
+{"ts":"2026-12-23T15:25:06.599Z","runId":"pass-20261223-152457","step":"inspect"}
+{"ts":"2026-12-23T15:25:09.782Z","runId":"pass-20261223-152457","step":"review"}
+2026-12-23T15:25:09+00:00 pass end pass-20261223-152457 ok
+2026-12-23T15:40:00+00:00 pass start pass-20261223-154000
+{"ts":"2026-12-23T15:40:06.068Z","runId":"pass-20261223-154000","step":"start"}
+{"ts":"2026-12-23T15:40:09.037Z","runId":"pass-20261223-154000","step":"inspect"}
+{"ts":"2026-12-23T15:40:11.447Z","runId":"pass-20261223-154000","step":"review"}
+2026-12-23T15:40:11+00:00 pass end pass-20261223-154000 ok
+2026-12-23T15:54:59+00:00 pass start pass-20261223-155459
+{"ts":"2026-12-23T15:55:05.870Z","runId":"pass-20261223-155459","step":"start"}
+{"ts":"2026-12-23T15:55:08.704Z","runId":"pass-20261223-155459","step":"inspect"}
+{"ts":"2026-12-23T15:55:11.729Z","runId":"pass-20261223-155459","step":"review"}
+2026-12-23T15:55:11+00:00 pass end pass-20261223-155459 ok
+2026-12-23T16:10:01+00:00 pass start pass-20261223-161001
+{"ts":"2026-12-23T16:10:08.813Z","runId":"pass-20261223-161001","step":"start"}
+{"ts":"2026-12-23T16:10:12.001Z","runId":"pass-20261223-161001","step":"inspect"}
+{"ts":"2026-12-23T16:10:14.318Z","runId":"pass-20261223-161001","step":"review"}
+2026-12-23T16:10:14+00:00 pass end pass-20261223-161001 ok
